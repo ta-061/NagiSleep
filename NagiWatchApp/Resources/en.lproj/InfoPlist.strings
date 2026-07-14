@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Nagi";
+"NSHealthShareUsageDescription" = "Nagi reads heart rate during the wake window to rank easier moments to wake.";
+"NSMotionUsageDescription" = "Nagi records wrist movement for up to two hours after start to improve future sleep-onset estimates, and uses it during the wake window to look for an easier moment to wake.";

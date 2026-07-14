@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Nagi";
+"NSHealthShareUsageDescription" = "睡眠開始と睡眠時間を読み取り、起床アラームを調整するために使用します。";
+"NSAlarmKitUsageDescription" = "睡眠開始から希望した時間後に、見逃しにくい起床アラームを鳴らすために使用します。";

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Nagi";
+"NSHealthShareUsageDescription" = "Nagi reads sleep onset and duration to adjust your wake alarm.";
+"NSAlarmKitUsageDescription" = "Nagi schedules a prominent wake alarm for the end of your chosen sleep window.";

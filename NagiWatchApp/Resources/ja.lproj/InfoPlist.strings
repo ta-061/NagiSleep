@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Nagi";
+"NSHealthShareUsageDescription" = "起床ウィンドウ内で起きやすいタイミングを判断するため、心拍を読み取ります。";
+"NSMotionUsageDescription" = "開始後の最長2時間は次回以降の入眠予測を改善するため、起床ウィンドウ内は起きやすいタイミングを探すため、手首の動きを使用します。";
